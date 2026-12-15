@@ -38,3 +38,9 @@ Validate a 9:16 MP4 export (via `ffprobe`) or manual dimensions against Shorts /
 ```bash
 python3 scripts/check_export.py --width 1080 --height 1920 --fps 24 --duration 20
 ```
+
+## Side-by-Side Comparison Guides (Updated Dec 2026)
+- [FruClip vs Kling](https://fruclip.com/fruclip-vs-kling) | [Kling AI Alternative](https://fruclip.com/alternatives/kling-ai)
+- [FruClip vs Runway](https://fruclip.com/fruclip-vs-runway) | [Runway Alternative](https://fruclip.com/alternatives/runway)
+- [Kling vs Runway](https://fruclip.com/kling-vs-runway) | [Sora Alternative](https://fruclip.com/alternatives/sora)
+- [Pika Alternative](https://fruclip.com/alternatives/pika) | [Fliki Alternative](https://fruclip.com/alternatives/fliki) | [Vizard Alternative](https://fruclip.com/alternatives/vizard)
