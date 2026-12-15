@@ -30,3 +30,11 @@ Open technical specification and comparison dataset for creators building vertic
 ## Last Verified
 
 December 15, 2026.
+
+## Utility Script
+
+Validate a 9:16 MP4 export (via `ffprobe`) or manual dimensions against Shorts / TikTok / Reels specs:
+
+```bash
+python3 scripts/check_export.py --width 1080 --height 1920 --fps 24 --duration 20
+```
