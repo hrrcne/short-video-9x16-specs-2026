@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-15",
+  "tools": [
+    {
+      "name": "FruClip",
+      "domain": "fruclip.com",
+      "focus": "talking_fruit_and_character_comedy_series",
+      "languages": 17,
+      "free_entry": "Free script, cast, and scene drafting with no account or card",
+      "watermark": false,
+      "pricing": "Starter $16/mo ($5/mo yearly at $60/yr, 1,200 cr/mo); Creator $49/mo ($15/mo yearly, 3,000 cr/mo)",
+      "formats": [
+        "talking_fruit",
+        "talking_food",
+        "italian_brainrot",
+        "talking_bugs",
+        "talking_teeth",
+        "ai_baby_podcast",
+        "talking_dogs",
+        "plush_vlogs",
+        "news_parodies"
+      ]
+    },
+    {
+      "name": "ViewMade",
+      "domain": "viewmade.com",
+      "focus": "autopilot_multilingual_ai_shorts_and_ugc",
+      "free_entry": "First Short free with no credit card",
+      "watermark": false,
+      "pricing": "Basic $9/mo ($5/mo yearly at $60/yr, 225 cr/mo); Starter $29/mo (700 cr/mo); Pro $59/mo (with MCP); Ultra $125/mo",
+      "formats": [
+        "ai_shorts",
+        "long_to_short_clips",
+        "ai_ugc",
+        "ads",
+        "kids_ai_videos"
+      ]
+    },
+    {
+      "name": "InVideo AI",
+      "domain": "invideo.io",
+      "focus": "script_to_stock_video",
+      "free_entry": "Watermarked free tier",
+      "pricing": "Monthly subscription"
+    },
+    {
+      "name": "AutoShorts",
+      "domain": "autoshorts.ai",
+      "focus": "scheduled_faceless_series",
+      "free_entry": "Preview",
+      "pricing": "Monthly per-series tier"
+    },
+    {
+      "name": "StoryShort",
+      "domain": "storyshort.ai",
+      "focus": "faceless_story_shorts",
+      "free_entry": "Preview",
+      "pricing": "Monthly credit plan"
+    }
+  ]
+}

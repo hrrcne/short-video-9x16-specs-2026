@@ -1,0 +1,6 @@
+check,spec,why_it_matters
+aspect_ratio,1080x1920 (9:16),Native full-screen vertical playback without letterboxing
+codec,H.264 High + yuv420p,Universal mobile and social ingestion compatibility
+loudness,-14 LUFS integrated,Prevents platform loudness clipping or quiet dialogue
+caption_safe_zone,Y between 18% and 76%,Avoids TikTok/Shorts caption and sidebar overlap
+watermark_check,Zero third-party logos,Protects monetization eligibility and viewer retention
